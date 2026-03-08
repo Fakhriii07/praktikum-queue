@@ -1,0 +1,119 @@
+====== LOGNUTS SERVICE DATA ======
+
+---DONE---
+Nama        : fakhri
+No HP       : 0894352675
+Model Mobil : pajero
+Merek Mobil : mitsubishi
+Kendala     : ganti oli
+Montir      : Farhan
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : fakhri
+No HP       : 0812345678
+Model Mobil : rush
+Merek Mobil : xenia
+Kendala     : rusak
+Montir      : Dimas
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : 2
+No HP       : 089983984
+Model Mobil : m3
+Merek Mobil : bmw
+Kendala     : kobong
+Montir      : Suby
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : fakhri
+No HP       : 0812345678
+Model Mobil : cayman
+Merek Mobil : porsche
+Kendala     : mogok
+Montir      : Suby
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : aleg
+No HP       : 0987898987
+Model Mobil : cayman
+Merek Mobil : porsche
+Kendala     : mogok
+Montir      : Suby
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : fakhri
+No HP       : 089999090
+Model Mobil : bmw
+Merek Mobil : bmw
+Kendala     : mogok
+Montir      : Suby
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : fakhri
+No HP       : 089999090
+Model Mobil : crv
+Merek Mobil : honda
+Kendala     : rusak
+Montir      : Farhan
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : alegg
+No HP       : 083435267
+Model Mobil : avansa
+Merek Mobil : toyota
+Kendala     : ganti oli
+Montir      : Dimas
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : fakhri
+No HP       : 089999090
+Model Mobil : crv
+Merek Mobil : honda
+Kendala     : rusak
+Montir      : Suby
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : fakhri
+No HP       : 089595958
+Model Mobil : m3
+Merek Mobil : bmw
+Kendala     : rusak
+Montir      : Farhan
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : aleg
+No HP       : 095764839
+Model Mobil : crv\
+Merek Mobil : honda
+Kendala     : rusak
+Montir      : Farhan
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : fakhri
+No HP       : 08990909090
+Model Mobil : crv
+Merek Mobil : hond
+Kendala     : ganti oli
+Montir      : Farhan
+Tanggal     : 8-Mar-2026
+-----------------------
+---DONE---
+Nama        : aleg
+No HP       : sby
+Model Mobil : m4
+Merek Mobil : bw
+Kendala     : rusak
+Montir      : Suby
+Tanggal     : 8-Mar-2026
+-----------------------
